@@ -10,11 +10,11 @@ linkText: "『ATONER』公式サイトを見る"
 published: true
 featured: false
 sites: [mugnet]
-works: []
+works: [atoner]
 createdAt: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2026-12-31
 contentUpdatedAt: 2026-12-24
-metadataUpdatedAt: 2026-12-24
+metadataUpdatedAt: 2026-12-31
 ---
 
 MUGnetの新作問いかけADV『ATONER』の公式サイトを公開しました。
